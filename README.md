@@ -14,10 +14,3 @@ Sinta-se à vontade para se conectar comigo ou me mandar uma mensagem:
 
 💻 Tech Stack & Ferramentas
 
-📊 Estrutura do Repositório
-
-📁 01-basico/ - Primeiros passos, variáveis, condicionais e laços de repetição.
-
-📁 02-intermediario/ - Funções, estruturas de dados, manipulação de arquivos.
-
-📁 03-avancado/ - Orientação a objetos, automações e projetos mais elaborados.
