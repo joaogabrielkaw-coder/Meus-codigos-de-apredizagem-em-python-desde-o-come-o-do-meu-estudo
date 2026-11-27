@@ -1,0 +1,37 @@
+name = input('digite seu nome:')
+age = input('digite sua idade:')
+gender = input('digite seu genero:')
+email = input('digite seu email:')
+area = input('digite sua area de atuação:')
+cargo = input('digite seu cargo:')
+salario = input('digite sua pretensão salarial:')
+telefone = input('digite seu telefone:')
+atuacao = input('digite seu tempo de atuação na area ou tempo de experiência:')
+print(f'''olá {name}!,seja bem vindo eo meu programa de cadastro de usuário!
+-name:{name}
+-age:{age}
+-genero:{gender}
+-email:{email}
+-area:{area}
+-cargo:{cargo}
+-salario:{salario}
+-telefone:{telefone}
+-tempo de atuação:{atuacao}
+''')
+
+with open('cadastro.txt', 'a', encoding='utf-8') as arquivo:
+    arquivo.write(f'--- NOVO CADASTRO ---\n')
+    arquivo.write(f'nome: {name}\n')
+    arquivo.write(f'idade: {age}\n')
+    arquivo.write(f'genero: {gender}\n')
+    arquivo.write(f'email: {email}\n')
+    arquivo.write(f'area de atuação: {area}\n')
+    arquivo.write(f'cargo: {cargo}\n')
+    arquivo.write(f'pretensão salarial: {salario}\n')
+    arquivo.write(f'telefone: {telefone}\n')
+    arquivo.write(f'tempo de atuação: {atuacao}\n')
+print('cadastro concluido com sucesso! obrigado pablo agradece se quiser saber o por que veja o comentario na linha de codigo abaixo ')
+#A ana nunca amou ele ele sabia disso e tentou pobre menino otário.
+import re 
+def ler_cadastro():
+    with open('cadastro.txt', 'r', encoding='utf-8') as arquivo:
